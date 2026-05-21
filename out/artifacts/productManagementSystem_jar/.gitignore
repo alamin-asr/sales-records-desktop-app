@@ -1,0 +1,17 @@
+# Java
+*.class
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Build
+/target/
+/out/
+
+# OS
+.DS_Store
